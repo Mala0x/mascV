@@ -6,13 +6,11 @@ module pc (
 );
 
 always_ff @(posedge clk) begin
-    
     if (rst) begin
         pc <= 32'h0000_0000;
+    end else begin
+        pc <= next_pc;
     end
-
-    pc <= next_pc;
-
 end
 
 endmodule

@@ -64,13 +64,13 @@ always_comb begin
         end
         LOAD_OP: begin
             alu_src_b = 2'b01;
+            mem_read = 1'b1;
             reg_write = 1'b1;
             wb_src = 2'b01;
         end
         STORE_OP: begin
             alu_src_b = 2'b01;
             mem_write = 1'b1;
-            reg_write = 1'b1;
         end
         IMM_OP: begin
             alu_src_b = 2'b01;
@@ -79,7 +79,7 @@ always_comb begin
         end
         REG_OP: begin
             alu_op_mode = 2'b10;
-            wb_src = 2'b11;
+            reg_write = 1'b1;
         end
         default: begin
             

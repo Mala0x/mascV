@@ -1,18 +1,12 @@
 module alu_control (
     input logic [1:0] alu_op_mode,
-    input logic [31:0] inst,
+    input logic [14:12] funct3,
+    input logic funct7_5,
+    input logic op_5,
     output logic [3:0] alu_op
 );
 
-logic [14:12] funct3;
-logic funct7_5;
-logic op_5;
-
 always_comb begin
-
-    assign funct3 = inst[14:12];
-    assign funct7_5 = inst[30];
-    assign op_5 = inst[5];
 
     case (alu_op_mode)
         2'b00: begin
