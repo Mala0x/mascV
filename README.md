@@ -2,8 +2,6 @@
 
 **mascV** is a custom RISC-V processor and System-on-Chip (SoC) project targeting an FPGA.
 
-> **Status:** Work in progress. Initial development and experimentation are currently taking place privately, and modules will be pushed here as they stabilize.
-
 ## Repository Structure
 
 - **[`core/`](core/)** — The RISC-V processor core (instruction execution, registers, and control logic).

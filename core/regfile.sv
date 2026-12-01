@@ -9,7 +9,7 @@ module regfile (
     input logic we
 );
     
-    logic [31:0] registers[31:0];
+    logic [31:0] registers[31:0] /* verilator public */;
 
     always_ff @(posedge clk) begin
         if (we && (rd_addr != 5'd0)) begin
