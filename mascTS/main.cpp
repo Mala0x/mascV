@@ -5,6 +5,25 @@
 #include <imgui/backends/imgui_impl_sdlrenderer3.h>
 
 #include <print>
+#include <vector>
+#include <string>
+#include <filesystem>
+
+void get_valid_programs() {
+
+    const std::filesystem::path target_path{"."};
+
+    for (auto const& dir_entry : std::filesystem::directory_iterator{target_path}) {
+        if (std::filesystem::is_regular_file(dir_entry.path())) {
+            std::println("{}", dir_entry.path().filename().string());
+            // Okay so this works for actually getting the files in the current folder
+            // I need to check which files are assembly or c and to an on the fly compilation
+            // of those files into riscv assembly and i need an output terminal screen
+            // to see if anything failed and if it did why it failed.
+        }
+    }
+
+}
 
 int main() {
 
@@ -69,7 +88,10 @@ int main() {
         ImGui_ImplSDL3_NewFrame();
         ImGui::NewFrame();
 
-        ImGui::Text("Test 123");
+        ImGui::Begin("Load program & ram viewer");
+        ImGui::Text("Load programs");
+        get_valid_programs();
+        ImGui::End();
 
         // Rendering
         ImGui::Render();
