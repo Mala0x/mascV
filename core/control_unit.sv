@@ -23,6 +23,7 @@ localparam logic [6:0] REG_OP = 7'b0110011;
 
 always_comb begin
 
+        // default init everything to prevent reading garbage
         reg_write = 1'b0;
         alu_src_a = 1'b0;
         alu_src_b = 2'b00;
