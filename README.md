@@ -18,7 +18,7 @@
     - [x] C++ core testbench (`tests/tb_core.cpp`)
     - [x] VCD waveform dumping (`sim/trace.vcd`)
   - [ ] CSRs (`Zicsr`) and trap handling
-    - [ ] Machine info CSRs (`misa`, `mvendorid`, `marchid`, `mhartid`)
+    - [x] Machine info CSRs (`misa`, `mvendorid`, `marchid`, `mhartid`)
     - [ ] `CSRRW`, `CSRRS`, `CSRRC` and immediate variants
     - [ ] Trap CSRs (`mstatus`, `mtvec`, `mepc`, `mcause`, `mtval`, `mie`, `mip`, `mscratch`)
     - [ ] Synchronous exceptions (illegal instruction, misaligned access, `ECALL`, `EBREAK`) and `MRET`
