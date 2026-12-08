@@ -2,6 +2,24 @@
 
 **mascV** is a custom RISC-V processor and System-on-Chip (SoC) project targeting a Xilinx FPGA.
 
+---
+
+## Current idea
+The core systemverilog code will be rewritten to be a bit nicer. The roadmap will also be rewritten for my newer better thought out idea for this project.
+
+So what is the eventual goal for this project?
+
+The goal for this project is the following:
+- Have a functional RV32I cpu implemented in systemverilog that can actually run on my real fpga.
+- Write a testsuite where I can test the core without needing to reflash the fpga constantly.
+- Write a small riscv bootloader that is loaded directly on the fpga itself and check if it is working.
+- Write a sd card driver so I can actually get some real riscv programs loaded from an sd card.
+- From there I can kinda do whatever. Only implementing RV32I is the bare minimum and that does not take a ton of size on my fpga this means that I can eventually implement other riscv extensions or other drivers in systemverilog directly.
+- If this all works I want this to be my own custom microcontroller that kinda acts like a really simple raspberry pi. Then I will make multiple software projects for my board like a simple operating system.
+- Be happy and have a cool project with multiple other projects that I can build on top of this and write drivers for other fun hardware to interface with.
+
+---
+
 ## Roadmap
 
 - [ ] **RV32I Base Core & Pipeline (`core/`, `tests/`)**
